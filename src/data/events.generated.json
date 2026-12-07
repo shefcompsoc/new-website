@@ -223,5 +223,20 @@
     "price": 0,
     "ticketLink": null,
     "updatedAt": "2026-11-20T15:25:00.000Z"
+  },
+  {
+    "id": "christmas-dinner",
+    "uid": "3d28a4ec2ff080dabd23c1df5f127e54",
+    "name": "Christmas Dinner",
+    "type": "social",
+    "status": "published",
+    "location": "TBC",
+    "description": "TBC",
+    "startsAt": "2026-12-09T18:00:00.000Z",
+    "endsAt": "2026-12-09T20:00:00.000Z",
+    "images": [],
+    "price": 0,
+    "ticketLink": null,
+    "updatedAt": "2026-12-06T21:57:00.000Z"
   }
 ]
